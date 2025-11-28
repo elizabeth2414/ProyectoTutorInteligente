@@ -1,0 +1,256 @@
+2025-11-23 01:36:27.702 | INFO     | app.main:lifespan:37 - 🚀 Iniciando aplicación...
+2025-11-23 01:36:27.702 | INFO     | app.main:lifespan:38 - Entorno: development
+2025-11-23 01:36:27.702 | INFO     | app.main:lifespan:39 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-23 01:36:28.085 | ERROR    | app.main:lifespan:47 - ❌ Error al conectar con la base de datos: connection was closed in the middle of operation
+2025-11-23 01:36:28.085 | INFO     | app.main:lifespan:53 - 📁 Directorio de uploads: ./uploads
+2025-11-23 01:39:42.339 | INFO     | app.main:lifespan:58 - 🛑 Cerrando aplicación...
+2025-11-23 01:48:05.862 | INFO     | app.main:lifespan:37 - 🚀 Iniciando aplicación...
+2025-11-23 01:48:05.869 | INFO     | app.main:lifespan:38 - Entorno: development
+2025-11-23 01:48:05.871 | INFO     | app.main:lifespan:39 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-23 01:48:06.244 | ERROR    | app.main:lifespan:47 - ❌ Error al conectar con la base de datos: connection was closed in the middle of operation
+2025-11-23 01:48:06.244 | INFO     | app.main:lifespan:53 - 📁 Directorio de uploads: ./uploads
+2025-11-23 02:19:25.371 | INFO     | app.main:lifespan:58 - 🛑 Cerrando aplicación...
+2025-11-23 02:25:55.471 | INFO     | app.main:lifespan:50 - 🚀 Iniciando aplicación...
+2025-11-23 02:25:55.492 | INFO     | app.main:lifespan:51 - Entorno: development
+2025-11-23 02:25:55.495 | INFO     | app.main:lifespan:52 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-23 02:26:25.359 | INFO     | app.main:lifespan:43 - 🚀 Iniciando aplicación...
+2025-11-23 02:26:25.375 | INFO     | app.main:lifespan:44 - Entorno: development
+2025-11-23 02:26:25.375 | INFO     | app.main:lifespan:45 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-23 02:26:48.145 | INFO     | app.main:lifespan:43 - 🚀 Iniciando aplicación...
+2025-11-23 02:26:48.145 | INFO     | app.main:lifespan:44 - Entorno: development
+2025-11-23 02:26:48.145 | INFO     | app.main:lifespan:45 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-23 02:26:48.379 | ERROR    | app.main:lifespan:53 - ❌ Error al conectar con la base de datos: connection was closed in the middle of operation
+2025-11-23 02:26:48.382 | INFO     | app.main:lifespan:59 - 📁 Directorio de uploads: ./uploads
+2025-11-23 02:42:54.276 | INFO     | app.main:lifespan:64 - 🛑 Cerrando aplicación...
+2025-11-23 02:44:02.891 | INFO     | app.main:lifespan:43 - 🚀 Iniciando aplicación...
+2025-11-23 02:44:02.921 | INFO     | app.main:lifespan:44 - Entorno: development
+2025-11-23 02:44:02.924 | INFO     | app.main:lifespan:45 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-23 02:44:03.994 | ERROR    | app.main:lifespan:53 - ❌ Error al conectar con la base de datos: connection was closed in the middle of operation
+2025-11-23 02:44:04.001 | INFO     | app.main:lifespan:59 - 📁 Directorio de uploads: ./uploads
+2025-11-23 16:10:25.164 | INFO     | app.main:lifespan:43 - 🚀 Iniciando aplicación...
+2025-11-23 16:10:25.183 | INFO     | app.main:lifespan:44 - Entorno: development
+2025-11-23 16:10:25.183 | INFO     | app.main:lifespan:45 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-23 16:10:25.743 | ERROR    | app.main:lifespan:53 - ❌ Error al conectar con la base de datos: connection was closed in the middle of operation
+2025-11-23 16:10:25.743 | INFO     | app.main:lifespan:59 - 📁 Directorio de uploads: ./uploads
+2025-11-23 21:07:43.133 | INFO     | app.main:lifespan:43 - 🚀 Iniciando aplicación...
+2025-11-23 21:07:43.146 | INFO     | app.main:lifespan:44 - Entorno: development
+2025-11-23 21:07:43.148 | INFO     | app.main:lifespan:45 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-23 21:07:44.162 | INFO     | app.main:lifespan:51 - ✅ Conexión a base de datos establecida
+2025-11-23 21:07:44.234 | INFO     | app.main:lifespan:59 - 📁 Directorio de uploads: ./uploads
+2025-11-23 21:09:33.532 | INFO     | app.main:log_requests:94 - ➡️  OPTIONS /api/v1/auth/register
+2025-11-23 21:09:33.544 | INFO     | app.main:log_requests:100 - ⬅️  OPTIONS /api/v1/auth/register - Status: 200 - Time: 0.01s
+2025-11-23 21:09:33.577 | INFO     | app.main:log_requests:94 - ➡️  POST /api/v1/auth/register
+2025-11-23 21:09:33.581 | INFO     | app.main:log_requests:100 - ⬅️  POST /api/v1/auth/register - Status: 404 - Time: 0.00s
+2025-11-24 01:21:14.380 | INFO     | app.main:lifespan:64 - 🛑 Cerrando aplicación...
+2025-11-24 01:21:44.322 | INFO     | app.main:lifespan:43 - 🚀 Iniciando aplicación...
+2025-11-24 01:21:44.340 | INFO     | app.main:lifespan:44 - Entorno: development
+2025-11-24 01:21:44.352 | INFO     | app.main:lifespan:45 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-24 01:21:54.258 | INFO     | app.main:lifespan:43 - 🚀 Iniciando aplicación...
+2025-11-24 01:21:54.259 | INFO     | app.main:lifespan:44 - Entorno: development
+2025-11-24 01:21:54.259 | INFO     | app.main:lifespan:45 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-24 01:21:57.136 | INFO     | app.main:lifespan:51 - ✅ Conexión a base de datos establecida
+2025-11-24 01:21:57.139 | INFO     | app.main:lifespan:59 - 📁 Directorio de uploads: ./uploads
+2025-11-24 01:26:27.128 | INFO     | app.main:lifespan:64 - 🛑 Cerrando aplicación...
+2025-11-24 01:32:38.510 | INFO     | app.main:lifespan:43 - 🚀 Iniciando aplicación...
+2025-11-24 01:32:38.512 | INFO     | app.main:lifespan:44 - Entorno: development
+2025-11-24 01:32:38.512 | INFO     | app.main:lifespan:45 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-24 01:32:38.817 | INFO     | app.main:lifespan:51 - ✅ Conexión a base de datos establecida
+2025-11-24 01:32:38.823 | INFO     | app.main:lifespan:59 - 📁 Directorio de uploads: ./uploads
+2025-11-24 01:33:09.192 | INFO     | app.main:lifespan:64 - 🛑 Cerrando aplicación...
+2025-11-24 01:33:17.199 | INFO     | app.main:lifespan:43 - 🚀 Iniciando aplicación...
+2025-11-24 01:33:17.203 | INFO     | app.main:lifespan:44 - Entorno: development
+2025-11-24 01:33:17.206 | INFO     | app.main:lifespan:45 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-24 01:33:17.645 | INFO     | app.main:lifespan:51 - ✅ Conexión a base de datos establecida
+2025-11-24 01:33:17.649 | INFO     | app.main:lifespan:59 - 📁 Directorio de uploads: ./uploads
+2025-11-24 01:35:09.026 | INFO     | app.main:lifespan:64 - 🛑 Cerrando aplicación...
+2025-11-24 01:39:09.074 | INFO     | app.main:lifespan:43 - 🚀 Iniciando aplicación...
+2025-11-24 01:39:09.074 | INFO     | app.main:lifespan:44 - Entorno: development
+2025-11-24 01:39:09.074 | INFO     | app.main:lifespan:45 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-24 01:39:09.667 | INFO     | app.main:lifespan:51 - ✅ Conexión a base de datos establecida
+2025-11-24 01:39:09.680 | INFO     | app.main:lifespan:59 - 📁 Directorio de uploads: ./uploads
+2025-11-24 01:51:37.787 | INFO     | app.main:lifespan:64 - 🛑 Cerrando aplicación...
+2025-11-24 01:51:47.016 | INFO     | app.main:lifespan:43 - 🚀 Iniciando aplicación...
+2025-11-24 01:51:47.020 | INFO     | app.main:lifespan:44 - Entorno: development
+2025-11-24 01:51:47.021 | INFO     | app.main:lifespan:45 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-24 01:51:47.545 | INFO     | app.main:lifespan:51 - ✅ Conexión a base de datos establecida
+2025-11-24 01:51:47.547 | INFO     | app.main:lifespan:59 - 📁 Directorio de uploads: ./uploads
+2025-11-24 01:58:07.589 | INFO     | app.main:log_requests:94 - ➡️  OPTIONS /api/v1/auth/register
+2025-11-24 01:58:07.639 | INFO     | app.main:log_requests:100 - ⬅️  OPTIONS /api/v1/auth/register - Status: 200 - Time: 0.07s
+2025-11-24 01:58:07.694 | INFO     | app.main:log_requests:94 - ➡️  POST /api/v1/auth/register
+2025-11-24 01:58:07.723 | INFO     | app.main:log_requests:100 - ⬅️  POST /api/v1/auth/register - Status: 404 - Time: 0.03s
+2025-11-24 02:17:15.610 | INFO     | app.main:lifespan:64 - 🛑 Cerrando aplicación...
+2025-11-24 02:17:41.835 | INFO     | app.main:lifespan:32 - 🚀 Iniciando aplicación...
+2025-11-24 02:17:41.852 | INFO     | app.main:lifespan:33 - Entorno: development
+2025-11-24 02:17:41.854 | INFO     | app.main:lifespan:34 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-24 02:17:42.687 | INFO     | app.main:lifespan:38 - ✅ Conexión a base de datos establecida
+2025-11-24 03:39:08.499 | INFO     | app.main:lifespan:32 - 🚀 Iniciando aplicación...
+2025-11-24 03:39:08.509 | INFO     | app.main:lifespan:33 - Entorno: development
+2025-11-24 03:39:08.509 | INFO     | app.main:lifespan:34 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-24 03:39:09.544 | INFO     | app.main:lifespan:38 - ✅ Conexión a base de datos establecida
+2025-11-24 03:41:17.035 | INFO     | app.main:log_requests:71 - ➡️  OPTIONS /api/v1/auth/register
+2025-11-24 03:41:17.235 | INFO     | app.main:log_requests:74 - ⬅️  OPTIONS /api/v1/auth/register - Status: 200 - Time: 0.28s
+2025-11-24 03:41:17.345 | INFO     | app.main:log_requests:71 - ➡️  POST /api/v1/auth/register
+2025-11-24 03:41:17.435 | INFO     | app.main:log_requests:74 - ⬅️  POST /api/v1/auth/register - Status: 404 - Time: 0.09s
+2025-11-24 03:44:11.628 | INFO     | app.main:log_requests:71 - ➡️  POST /api/v1/auth/register
+2025-11-24 03:44:11.734 | INFO     | app.main:log_requests:74 - ⬅️  POST /api/v1/auth/register - Status: 404 - Time: 0.11s
+2025-11-24 03:55:45.393 | INFO     | app.main:log_requests:71 - ➡️  GET /api/v1
+2025-11-24 03:55:46.048 | INFO     | app.main:log_requests:74 - ⬅️  GET /api/v1 - Status: 404 - Time: 0.69s
+2025-11-24 03:55:53.225 | INFO     | app.main:log_requests:71 - ➡️  GET /favicon.ico
+2025-11-24 03:55:53.233 | INFO     | app.main:log_requests:74 - ⬅️  GET /favicon.ico - Status: 404 - Time: 0.01s
+2025-11-24 03:56:02.964 | INFO     | app.main:log_requests:71 - ➡️  GET /api/v1/auth/register
+2025-11-24 03:56:03.037 | INFO     | app.main:log_requests:74 - ⬅️  GET /api/v1/auth/register - Status: 404 - Time: 0.07s
+2025-11-24 12:37:43.556 | INFO     | app.main:lifespan:32 - 🚀 Iniciando aplicación...
+2025-11-24 12:37:43.564 | INFO     | app.main:lifespan:33 - Entorno: development
+2025-11-24 12:37:43.567 | INFO     | app.main:lifespan:34 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-24 12:37:44.976 | INFO     | app.main:lifespan:38 - ✅ Conexión a base de datos establecida
+2025-11-24 12:41:26.779 | INFO     | app.main:log_requests:71 - ➡️  OPTIONS /api/v1/auth/register
+2025-11-24 12:41:27.095 | INFO     | app.main:log_requests:74 - ⬅️  OPTIONS /api/v1/auth/register - Status: 200 - Time: 0.27s
+2025-11-24 12:41:27.364 | INFO     | app.main:log_requests:71 - ➡️  POST /api/v1/auth/register
+2025-11-24 12:41:27.595 | INFO     | app.main:log_requests:74 - ⬅️  POST /api/v1/auth/register - Status: 404 - Time: 0.23s
+2025-11-24 12:44:03.236 | INFO     | app.main:log_requests:71 - ➡️  GET /api/v1/auth/register
+2025-11-24 12:44:03.659 | INFO     | app.main:log_requests:74 - ⬅️  GET /api/v1/auth/register - Status: 404 - Time: 0.49s
+2025-11-24 12:44:07.282 | INFO     | app.main:log_requests:71 - ➡️  GET /favicon.ico
+2025-11-24 12:44:07.291 | INFO     | app.main:log_requests:74 - ⬅️  GET /favicon.ico - Status: 404 - Time: 0.02s
+2025-11-24 12:50:33.769 | INFO     | app.main:lifespan:45 - 🛑 Cerrando aplicación...
+2025-11-24 12:51:42.903 | INFO     | app.main:lifespan:32 - 🚀 Iniciando aplicación...
+2025-11-24 12:51:42.924 | INFO     | app.main:lifespan:33 - Entorno: development
+2025-11-24 12:51:42.924 | INFO     | app.main:lifespan:34 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-24 12:51:43.555 | INFO     | app.main:lifespan:38 - ✅ Conexión a base de datos establecida
+2025-11-24 12:55:34.500 | INFO     | app.main:log_requests:71 - ➡️  GET /api/v1/auth/register
+2025-11-24 12:55:34.596 | INFO     | app.main:log_requests:74 - ⬅️  GET /api/v1/auth/register - Status: 404 - Time: 0.11s
+2025-11-24 12:58:22.819 | INFO     | app.main:log_requests:71 - ➡️  GET /auth/register
+2025-11-24 12:58:22.838 | INFO     | app.main:log_requests:74 - ⬅️  GET /auth/register - Status: 404 - Time: 0.02s
+2025-11-24 13:03:07.987 | INFO     | app.main:lifespan:45 - 🛑 Cerrando aplicación...
+2025-11-24 13:06:42.870 | INFO     | app.main:lifespan:32 - 🚀 Iniciando aplicación...
+2025-11-24 13:06:42.877 | INFO     | app.main:lifespan:33 - Entorno: development
+2025-11-24 13:06:42.877 | INFO     | app.main:lifespan:34 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-24 13:06:43.262 | INFO     | app.main:lifespan:38 - ✅ Conexión a base de datos establecida
+2025-11-24 13:06:57.880 | INFO     | app.main:log_requests:71 - ➡️  GET /docs
+2025-11-24 13:06:57.899 | INFO     | app.main:log_requests:74 - ⬅️  GET /docs - Status: 200 - Time: 0.02s
+2025-11-24 13:06:59.332 | INFO     | app.main:log_requests:71 - ➡️  GET /openapi.json
+2025-11-24 13:06:59.538 | INFO     | app.main:log_requests:74 - ⬅️  GET /openapi.json - Status: 200 - Time: 0.21s
+2025-11-24 13:08:30.567 | INFO     | app.main:log_requests:71 - ➡️  POST /api/v1/auth/auth/register
+2025-11-24 13:10:50.275 | INFO     | app.main:lifespan:45 - 🛑 Cerrando aplicación...
+2025-11-24 13:13:50.318 | INFO     | app.main:lifespan:32 - 🚀 Iniciando aplicación...
+2025-11-24 13:13:50.322 | INFO     | app.main:lifespan:33 - Entorno: development
+2025-11-24 13:13:50.322 | INFO     | app.main:lifespan:34 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-24 13:13:50.901 | INFO     | app.main:lifespan:38 - ✅ Conexión a base de datos establecida
+2025-11-24 13:13:56.437 | INFO     | app.main:log_requests:71 - ➡️  GET /docs
+2025-11-24 13:13:56.440 | INFO     | app.main:log_requests:74 - ⬅️  GET /docs - Status: 200 - Time: 0.00s
+2025-11-24 13:13:58.497 | INFO     | app.main:log_requests:71 - ➡️  GET /openapi.json
+2025-11-24 13:13:58.665 | INFO     | app.main:log_requests:74 - ⬅️  GET /openapi.json - Status: 200 - Time: 0.17s
+2025-11-24 13:14:48.659 | INFO     | app.main:log_requests:71 - ➡️  POST /api/v1/auth/auth/register
+2025-11-24 13:19:53.395 | INFO     | app.main:log_requests:71 - ➡️  GET /docs
+2025-11-24 13:19:53.541 | INFO     | app.main:log_requests:74 - ⬅️  GET /docs - Status: 200 - Time: 0.16s
+2025-11-24 13:19:54.654 | INFO     | app.main:log_requests:71 - ➡️  GET /openapi.json
+2025-11-24 13:19:54.749 | INFO     | app.main:log_requests:74 - ⬅️  GET /openapi.json - Status: 200 - Time: 0.10s
+2025-11-24 13:20:43.702 | INFO     | app.main:log_requests:71 - ➡️  POST /api/v1/auth/auth/register
+2025-11-24 13:23:30.914 | INFO     | app.main:lifespan:45 - 🛑 Cerrando aplicación...
+2025-11-24 13:24:13.248 | INFO     | app.main:lifespan:32 - 🚀 Iniciando aplicación...
+2025-11-24 13:24:13.257 | INFO     | app.main:lifespan:33 - Entorno: development
+2025-11-24 13:24:13.257 | INFO     | app.main:lifespan:34 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-24 13:24:13.779 | INFO     | app.main:lifespan:38 - ✅ Conexión a base de datos establecida
+2025-11-24 13:27:21.572 | INFO     | app.main:lifespan:45 - 🛑 Cerrando aplicación...
+2025-11-24 13:27:38.368 | INFO     | app.main:lifespan:32 - 🚀 Iniciando aplicación...
+2025-11-24 13:27:38.368 | INFO     | app.main:lifespan:33 - Entorno: development
+2025-11-24 13:27:38.373 | INFO     | app.main:lifespan:34 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-24 13:27:38.992 | INFO     | app.main:lifespan:38 - ✅ Conexión a base de datos establecida
+2025-11-24 13:27:48.495 | INFO     | app.main:log_requests:71 - ➡️  GET /docs
+2025-11-24 13:27:48.499 | INFO     | app.main:log_requests:74 - ⬅️  GET /docs - Status: 200 - Time: 0.00s
+2025-11-24 13:27:58.285 | INFO     | app.main:log_requests:71 - ➡️  GET /openapi.json
+2025-11-24 13:27:58.438 | INFO     | app.main:log_requests:74 - ⬅️  GET /openapi.json - Status: 200 - Time: 0.15s
+2025-11-24 13:28:42.679 | INFO     | app.main:log_requests:71 - ➡️  POST /api/v1/auth/auth/register
+2025-11-24 13:31:24.886 | INFO     | app.main:log_requests:71 - ➡️  GET /docs
+2025-11-24 13:31:24.978 | INFO     | app.main:log_requests:74 - ⬅️  GET /docs - Status: 200 - Time: 0.09s
+2025-11-24 13:31:27.567 | INFO     | app.main:log_requests:71 - ➡️  GET /openapi.json
+2025-11-24 13:31:27.687 | INFO     | app.main:log_requests:74 - ⬅️  GET /openapi.json - Status: 200 - Time: 0.12s
+2025-11-24 13:32:21.332 | INFO     | app.main:log_requests:71 - ➡️  POST /api/v1/auth/auth/register
+2025-11-24 13:35:08.204 | INFO     | app.main:lifespan:45 - 🛑 Cerrando aplicación...
+2025-11-24 13:36:58.749 | INFO     | app.main:lifespan:32 - 🚀 Iniciando aplicación...
+2025-11-24 13:36:58.754 | INFO     | app.main:lifespan:33 - Entorno: development
+2025-11-24 13:36:58.754 | INFO     | app.main:lifespan:34 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-24 13:36:59.574 | INFO     | app.main:lifespan:38 - ✅ Conexión a base de datos establecida
+2025-11-24 13:37:23.256 | INFO     | app.main:log_requests:71 - ➡️  GET /docs
+2025-11-24 13:37:23.258 | INFO     | app.main:log_requests:74 - ⬅️  GET /docs - Status: 200 - Time: 0.00s
+2025-11-24 13:37:33.308 | INFO     | app.main:log_requests:71 - ➡️  GET /openapi.json
+2025-11-24 13:37:33.540 | INFO     | app.main:log_requests:74 - ⬅️  GET /openapi.json - Status: 200 - Time: 0.23s
+2025-11-24 13:38:51.854 | INFO     | app.main:log_requests:71 - ➡️  POST /api/v1/auth/register
+2025-11-24 13:40:42.065 | INFO     | app.main:lifespan:45 - 🛑 Cerrando aplicación...
+2025-11-24 13:42:18.323 | INFO     | app.main:lifespan:32 - 🚀 Iniciando aplicación...
+2025-11-24 13:42:18.327 | INFO     | app.main:lifespan:33 - Entorno: development
+2025-11-24 13:42:18.327 | INFO     | app.main:lifespan:34 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-24 13:42:19.129 | INFO     | app.main:lifespan:38 - ✅ Conexión a base de datos establecida
+2025-11-24 13:43:57.541 | INFO     | app.main:log_requests:71 - ➡️  GET /docs
+2025-11-24 13:43:57.636 | INFO     | app.main:log_requests:74 - ⬅️  GET /docs - Status: 200 - Time: 0.11s
+2025-11-24 13:44:06.946 | INFO     | app.main:log_requests:71 - ➡️  GET /openapi.json
+2025-11-24 13:44:12.160 | INFO     | app.main:log_requests:74 - ⬅️  GET /openapi.json - Status: 200 - Time: 5.21s
+2025-11-24 13:44:43.387 | INFO     | app.main:log_requests:71 - ➡️  OPTIONS /api/v1/register
+2025-11-24 13:44:43.404 | INFO     | app.main:log_requests:74 - ⬅️  OPTIONS /api/v1/register - Status: 200 - Time: 0.02s
+2025-11-24 13:44:43.427 | INFO     | app.main:log_requests:71 - ➡️  POST /api/v1/register
+2025-11-24 13:44:43.458 | INFO     | app.main:log_requests:74 - ⬅️  POST /api/v1/register - Status: 404 - Time: 0.03s
+2025-11-24 13:51:48.616 | INFO     | app.main:log_requests:71 - ➡️  GET /docs
+2025-11-24 13:51:51.233 | INFO     | app.main:log_requests:74 - ⬅️  GET /docs - Status: 200 - Time: 2.71s
+2025-11-24 13:51:53.134 | INFO     | app.main:lifespan:45 - 🛑 Cerrando aplicación...
+2025-11-24 13:52:46.047 | INFO     | app.main:lifespan:32 - 🚀 Iniciando aplicación...
+2025-11-24 13:52:46.065 | INFO     | app.main:lifespan:33 - Entorno: development
+2025-11-24 13:52:46.065 | INFO     | app.main:lifespan:34 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-24 13:52:46.658 | INFO     | app.main:lifespan:38 - ✅ Conexión a base de datos establecida
+2025-11-24 13:52:46.736 | INFO     | app.main:log_requests:71 - ➡️  GET /openapi.json
+2025-11-24 13:52:46.922 | INFO     | app.main:log_requests:74 - ⬅️  GET /openapi.json - Status: 200 - Time: 0.19s
+2025-11-24 13:53:26.173 | INFO     | app.main:log_requests:71 - ➡️  POST /api/v1/auth/auth/register
+2025-11-24 13:53:42.775 | INFO     | app.main:log_requests:71 - ➡️  GET /docs
+2025-11-24 13:53:42.779 | INFO     | app.main:log_requests:74 - ⬅️  GET /docs - Status: 200 - Time: 0.00s
+2025-11-24 13:53:43.430 | INFO     | app.main:log_requests:71 - ➡️  GET /openapi.json
+2025-11-24 13:53:43.440 | INFO     | app.main:log_requests:74 - ⬅️  GET /openapi.json - Status: 200 - Time: 0.01s
+2025-11-24 13:55:55.729 | INFO     | app.main:lifespan:45 - 🛑 Cerrando aplicación...
+2025-11-24 13:56:15.681 | INFO     | app.main:lifespan:32 - 🚀 Iniciando aplicación...
+2025-11-24 13:56:15.684 | INFO     | app.main:lifespan:33 - Entorno: development
+2025-11-24 13:56:15.684 | INFO     | app.main:lifespan:34 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-24 13:56:16.814 | INFO     | app.main:lifespan:38 - ✅ Conexión a base de datos establecida
+2025-11-24 13:58:29.460 | INFO     | app.main:lifespan:45 - 🛑 Cerrando aplicación...
+2025-11-24 13:58:53.746 | INFO     | app.main:lifespan:32 - 🚀 Iniciando aplicación...
+2025-11-24 13:58:53.754 | INFO     | app.main:lifespan:33 - Entorno: development
+2025-11-24 13:58:53.758 | INFO     | app.main:lifespan:34 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-24 13:58:54.558 | INFO     | app.main:lifespan:38 - ✅ Conexión a base de datos establecida
+2025-11-24 14:00:35.787 | INFO     | app.main:log_requests:71 - ➡️  GET /docs
+2025-11-24 14:00:35.839 | INFO     | app.main:log_requests:74 - ⬅️  GET /docs - Status: 200 - Time: 0.06s
+2025-11-24 14:00:45.180 | INFO     | app.main:log_requests:71 - ➡️  GET /openapi.json
+2025-11-24 14:00:45.647 | INFO     | app.main:log_requests:74 - ⬅️  GET /openapi.json - Status: 200 - Time: 0.47s
+2025-11-24 14:02:35.568 | INFO     | app.main:log_requests:71 - ➡️  POST /api/v1/auth/auth/register
+2025-11-24 14:02:51.955 | INFO     | app.main:log_requests:71 - ➡️  POST /api/v1/auth/auth/register
+2025-11-24 15:27:36.077 | INFO     | app.main:lifespan:32 - 🚀 Iniciando aplicación...
+2025-11-24 15:27:36.082 | INFO     | app.main:lifespan:33 - Entorno: development
+2025-11-24 15:27:36.083 | INFO     | app.main:lifespan:34 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-24 15:27:36.817 | INFO     | app.main:lifespan:38 - ✅ Conexión a base de datos establecida
+2025-11-24 16:22:42.538 | INFO     | app.main:lifespan:45 - 🛑 Cerrando aplicación...
+2025-11-24 16:27:21.559 | INFO     | app.main:lifespan:32 - 🚀 Iniciando aplicación...
+2025-11-24 16:27:21.565 | INFO     | app.main:lifespan:33 - Entorno: development
+2025-11-24 16:27:21.566 | INFO     | app.main:lifespan:34 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-24 16:27:22.139 | INFO     | app.main:lifespan:38 - ✅ Conexión a base de datos establecida
+2025-11-27 17:07:18.229 | INFO     | app.main:lifespan:32 - 🚀 Iniciando aplicación...
+2025-11-27 17:07:18.234 | INFO     | app.main:lifespan:33 - Entorno: development
+2025-11-27 17:07:18.235 | INFO     | app.main:lifespan:34 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-27 17:07:18.958 | INFO     | app.main:lifespan:38 - ✅ Conexión a base de datos establecida
+2025-11-27 17:09:57.851 | INFO     | app.main:log_requests:71 - ➡️  OPTIONS /api/v1/register
+2025-11-27 17:09:57.923 | INFO     | app.main:log_requests:74 - ⬅️  OPTIONS /api/v1/register - Status: 200 - Time: 0.10s
+2025-11-27 17:09:57.985 | INFO     | app.main:log_requests:71 - ➡️  POST /api/v1/register
+2025-11-27 17:09:58.033 | INFO     | app.main:log_requests:74 - ⬅️  POST /api/v1/register - Status: 404 - Time: 0.05s
+2025-11-28 14:51:50.968 | INFO     | app.main:lifespan:32 - 🚀 Iniciando aplicación...
+2025-11-28 14:51:50.975 | INFO     | app.main:lifespan:33 - Entorno: development
+2025-11-28 14:51:50.976 | INFO     | app.main:lifespan:34 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-28 14:51:51.753 | INFO     | app.main:lifespan:38 - ✅ Conexión a base de datos establecida
+2025-11-28 15:08:09.661 | INFO     | app.main:lifespan:45 - 🛑 Cerrando aplicación...
+2025-11-28 15:14:35.647 | INFO     | app.main:lifespan:32 - 🚀 Iniciando aplicación...
+2025-11-28 15:14:35.651 | INFO     | app.main:lifespan:33 - Entorno: development
+2025-11-28 15:14:35.651 | INFO     | app.main:lifespan:34 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-28 15:14:36.109 | INFO     | app.main:lifespan:38 - ✅ Conexión a base de datos establecida
+2025-11-28 15:15:08.594 | INFO     | app.main:lifespan:32 - 🚀 Iniciando aplicación...
+2025-11-28 15:15:08.597 | INFO     | app.main:lifespan:33 - Entorno: development
+2025-11-28 15:15:08.597 | INFO     | app.main:lifespan:34 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-28 15:15:08.843 | INFO     | app.main:lifespan:38 - ✅ Conexión a base de datos establecida
+2025-11-28 15:20:02.120 | INFO     | app.main:lifespan:45 - 🛑 Cerrando aplicación...
+2025-11-28 15:20:23.871 | INFO     | app.main:lifespan:32 - 🚀 Iniciando aplicación...
+2025-11-28 15:20:23.875 | INFO     | app.main:lifespan:33 - Entorno: development
+2025-11-28 15:20:23.875 | INFO     | app.main:lifespan:34 - Base de datos: localhost:5432/proyecto_tutor
+2025-11-28 15:20:24.789 | INFO     | app.main:lifespan:38 - ✅ Conexión a base de datos establecida
+2025-11-28 15:20:51.843 | INFO     | app.main:lifespan:45 - 🛑 Cerrando aplicación...

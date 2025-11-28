@@ -1,0 +1,172 @@
+version: '3.8'
+
+services:
+  # Base de datos PostgreSQL
+  postgres:
+    image: postgres:15-alpine
+    container_name: reading_platform_db
+    environment:
+      POSTGRES_DB: reading_platform_db
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres123
+      PGDATA: /var/lib/postgresql/data/pgdata
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./database/init.sql:/docker-entrypoint-initdb.d/init.sql
+    networks:
+      - reading_network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Redis (opcional - para caché y tareas async)
+  redis:
+    image: redis:7-alpine
+    container_name: reading_platform_redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    networks:
+      - reading_network
+    command: redis-server --appendonly yes
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+  # Backend FastAPI
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: reading_platform_backend
+    environment:
+      # Database
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_USER: postgres
+      DB_PASSWORD: postgres123
+      DB_NAME: reading_platform_db
+      
+      # Redis
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+      USE_REDIS: "True"
+      
+      # Security
+      SECRET_KEY: "development-secret-key-change-in-production"
+      ALGORITHM: "HS256"
+      
+      # AI Models
+      USE_VOSK: "True"
+      VOSK_MODEL_PATH: "/app/ai_models/vosk/vosk-model-es-0.42"
+      USE_WHISPER: "False"
+      USE_WAV2VEC: "False"
+      
+      # TTS
+      TTS_ENGINE: "gtts"
+      
+      # Storage
+      STORAGE_TYPE: "local"
+      UPLOAD_DIR: "/app/uploads"
+      
+      # Other
+      ENVIRONMENT: "development"
+      DEBUG: "True"
+      LOG_LEVEL: "INFO"
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/app
+      - backend_uploads:/app/uploads
+      - ai_models:/app/ai_models
+      - backend_logs:/app/logs
+    networks:
+      - reading_network
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+
+  # Frontend React
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: reading_platform_frontend
+    environment:
+      VITE_API_URL: "http://localhost:8000/api/v1"
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    networks:
+      - reading_network
+    depends_on:
+      - backend
+    command: npm run dev -- --host
+
+  # Ollama (para IA local - opcional)
+  ollama:
+    image: ollama/ollama:latest
+    container_name: reading_platform_ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    networks:
+      - reading_network
+    # Descomentar para GPU support
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: 1
+    #           capabilities: [gpu]
+
+  # PgAdmin (opcional - para administrar PostgreSQL)
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: reading_platform_pgadmin
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@reading-platform.com
+      PGADMIN_DEFAULT_PASSWORD: admin123
+      PGADMIN_CONFIG_SERVER_MODE: 'False'
+    ports:
+      - "5050:80"
+    volumes:
+      - pgadmin_data:/var/lib/pgadmin
+    networks:
+      - reading_network
+    depends_on:
+      - postgres
+
+volumes:
+  postgres_data:
+    driver: local
+  redis_data:
+    driver: local
+  backend_uploads:
+    driver: local
+  ai_models:
+    driver: local
+  backend_logs:
+    driver: local
+  ollama_data:
+    driver: local
+  pgadmin_data:
+    driver: local
+
+networks:
+  reading_network:
+    driver: bridge
